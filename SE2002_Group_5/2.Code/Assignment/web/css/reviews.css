@@ -1,0 +1,197 @@
+/* ===== GLOBAL BACKGROUND ===== */
+
+body{
+    margin:0;
+    font-family:Segoe UI, Arial, sans-serif;
+    background:#f4f6f9;
+}
+
+/* ===== PAGE LAYOUT ===== */
+
+.main-wrap{
+    margin-left:230px;
+    padding:30px 40px;
+    min-height:100vh;
+    width:calc(100% - 230px);
+    box-sizing:border-box;
+}
+
+/* ===== CONTENT WIDTH ===== */
+
+.content{
+    width:100%;
+    max-width:1400px;
+}
+/* review card */
+
+.review-card{
+    background:#fff;
+    border-radius:8px;
+    padding:18px 22px;
+    margin-bottom:16px;
+    box-shadow:0 2px 8px rgba(0,0,0,.06);
+    display:flex;
+    gap:20px;
+    align-items:flex-start;
+}
+
+.review-card:hover{
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+
+/* left info */
+
+.review-meta{
+    min-width:170px;
+}
+
+.review-meta strong{
+    font-size:13px;
+    display:block;
+    margin-bottom:3px;
+}
+
+.review-meta small{
+    font-size:11px;
+    color:#999;
+}
+
+/* star */
+
+.stars{
+    color:#f4a620;
+    font-size:14px;
+    margin:6px 0;
+}
+
+/* product tag */
+
+.review-product{
+    font-size:12px;
+    color:#666;
+    background:#f5f5f5;
+    padding:3px 8px;
+    border-radius:4px;
+    display:inline-block;
+    margin-top:4px;
+}
+
+/* content */
+
+.review-body{
+    flex:1;
+}
+
+.review-comment{
+    font-size:13px;
+    color:#333;
+    margin-bottom:10px;
+    line-height:1.6;
+}
+
+/* admin reply */
+
+.reply-box{
+    background:#f8f9fa;
+    border-left:3px solid #1a1a2e;
+    padding:10px 12px;
+    border-radius:0 4px 4px 0;
+    margin-bottom:10px;
+    font-size:12px;
+    color:#555;
+}
+
+.reply-time{
+    font-size:11px;
+    color:#999;
+    display:block;
+    margin-top:3px;
+}
+
+/* reply form */
+
+.reply-form textarea{
+    width:100%;
+    padding:9px 12px;
+    border:1px solid #ddd;
+    border-radius:4px;
+    font-size:13px;
+    resize:vertical;
+    min-height:65px;
+}
+
+.reply-form textarea:focus{
+    border-color:#1a1a2e;
+    outline:none;
+}
+
+/* buttons */
+
+.actions{
+    display:flex;
+    gap:8px;
+    margin-top:10px;
+}
+
+.btn{
+    padding:7px 16px;
+    border:none;
+    border-radius:4px;
+    cursor:pointer;
+    font-size:12px;
+    font-weight:600;
+}
+
+/* reply */
+
+.btn-reply{
+    background:#1a1a2e;
+    color:#fff;
+}
+
+.btn-reply:hover{
+    background:#e94560;
+}
+
+/* clear */
+
+.btn-clear{
+    background:#e3f2fd;
+    color:#1565c0;
+}
+
+/* delete */
+
+.btn-del{
+    background:#ffebee;
+    color:#c62828;
+}
+
+.btn-del:hover{
+    background:#c62828;
+    color:#fff;
+}
+
+/* pagination */
+
+.pagination{
+    display:flex;
+    gap:6px;
+    margin-top:20px;
+}
+
+.page-btn{
+    padding:6px 12px;
+    border:1px solid #ddd;
+    background:#fff;
+    border-radius:4px;
+    text-decoration:none;
+    color:#333;
+    font-size:13px;
+}
+
+.page-btn.active{
+    background:#1a1a2e;
+    color:#fff;
+    border-color:#1a1a2e;
+}

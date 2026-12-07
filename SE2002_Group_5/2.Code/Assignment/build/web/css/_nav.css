@@ -1,0 +1,123 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Mar 14, 2026, 11:06:08 PM
+    Author     : ADMIN
+*/
+
+body{
+    margin:0;
+    font-family:Segoe UI, Arial, sans-serif;
+}
+
+/* SIDEBAR */
+.sidebar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:230px;
+    height:100vh;
+    background:#1a1a2e;
+    color:#ccc;
+    display:flex;
+    flex-direction:column;
+}
+
+/* LOGO */
+.sidebar-logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:18px;
+    border-bottom:1px solid rgba(255,255,255,.1);
+}
+
+.sidebar-logo span{
+    font-size:22px;
+}
+
+.sidebar-logo div span{
+    font-weight:600;
+    color:#fff;
+}
+
+.sidebar-logo small{
+    display:block;
+    font-size:11px;
+    color:#aaa;
+}
+
+/* SECTION TITLE */
+.nav-section{
+    padding:14px 18px 6px;
+    font-size:11px;
+    text-transform:uppercase;
+    color:#777;
+}
+
+/* MENU LINK */
+.nav-link{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:10px 18px;
+    color:#ccc;
+    text-decoration:none;
+    font-size:14px;
+    transition:background .2s;
+}
+
+.nav-link:hover{
+    background:#2d2d44;
+    color:#fff;
+}
+
+.nav-link.active{
+    background:#3949ab;
+    color:#fff;
+}
+
+/* ICON */
+.ico{
+    width:18px;
+    text-align:center;
+}
+
+/* FOOTER */
+.sidebar-footer{
+    margin-top:auto;
+    padding:15px 18px;
+    border-top:1px solid rgba(255,255,255,.1);
+    font-size:13px;
+}
+
+.sidebar-footer a{
+    color:#bbb;
+    text-decoration:none;
+}
+
+.sidebar-footer a:hover{
+    color:#fff;
+}
+.sidebar{
+    position:fixed;
+    left:0;
+    top:0;
+    width:230px;
+    height:100vh;
+}
+
+.main-wrap{
+    margin-left:230px;
+    padding:30px;
+}
+.sidebar{
+    width:230px;
+    position:fixed;
+    left:0;
+    top:0;
+    bottom:0;
+    background:#1a1a2e;
+}

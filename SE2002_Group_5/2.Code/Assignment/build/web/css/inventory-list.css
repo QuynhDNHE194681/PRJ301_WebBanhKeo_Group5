@@ -1,0 +1,162 @@
+/* ===== GLOBAL ===== */
+
+body{
+    margin:0;
+    font-family:Segoe UI, Arial, sans-serif;
+    background:#f4f6f9;
+}
+
+/* ===== LAYOUT ===== */
+
+.main-wrap{
+    margin-left:230px;
+    padding:30px 40px;
+    min-height:100vh;
+    width:calc(100% - 230px);
+    box-sizing:border-box;
+}
+
+/* ===== TITLE ===== */
+
+.topbar{
+    margin-bottom:20px;
+}
+
+.topbar h1{
+    margin:0;
+    font-size:26px;
+    font-weight:700;
+}
+
+/* ===== CONTENT ===== */
+
+.content{
+    width:100%;
+}
+.content table{
+    width:100%;
+}
+
+/* ===== CARD ===== */
+
+.config-card{
+    background:#fff;
+    padding:30px 40px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,.06);
+    width:100%;
+}
+/* ===== TABLE ===== */
+table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:13px;
+    background:#fff;
+    table-layout:auto;   /* đổi dòng này */
+}
+
+th{
+    background:#f8f9fa;
+    padding:11px 14px;
+    text-align:left;
+    font-weight:600;
+    color:#555;
+    border-bottom:2px solid #e0e0e0;
+}
+
+td{
+    padding:11px 14px;
+    border-bottom:1px solid #f0f0f0;
+    vertical-align:middle;
+}
+
+tr:last-child td{
+    border-bottom:none;
+}
+
+tr:hover td{
+    background:#fafafa;
+}
+
+/* ===== PRODUCT CELL ===== */
+
+.product-cell{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.product-cell img{
+    width:50px;
+    height:50px;
+    object-fit:cover;
+    border-radius:6px;
+    border:1px solid #eee;
+}
+
+/* ===== STOCK BADGE ===== */
+
+.stock-badge{
+    padding:4px 11px;
+    border-radius:20px;
+    font-size:11px;
+    font-weight:600;
+}
+
+.stock-good{
+    background:#e8f5e9;
+    color:#2e7d32;
+}
+
+.stock-low{
+    background:#fff8e1;
+    color:#f57f17;
+}
+
+.stock-out{
+    background:#ffebee;
+    color:#c62828;
+}
+
+/* ===== BUTTON ===== */
+
+.btn-action{
+    padding:6px 14px;
+    border-radius:4px;
+    background:#1a1a2e;
+    color:#fff;
+    text-decoration:none;
+    font-size:12px;
+    font-weight:600;
+    border:none;
+    cursor:pointer;
+}
+
+.btn-action:hover{
+    background:#e94560;
+}
+
+/* ===== PAGINATION ===== */
+
+.pagination{
+    display:flex;
+    gap:6px;
+    margin-top:20px;
+}
+
+.page-btn{
+    padding:6px 12px;
+    border:1px solid #ddd;
+    background:#fff;
+    border-radius:4px;
+    text-decoration:none;
+    color:#333;
+    font-size:13px;
+}
+
+.page-btn.active{
+    background:#1a1a2e;
+    color:#fff;
+    font-weight:600;
+    border-color:#1a1a2e;
+}

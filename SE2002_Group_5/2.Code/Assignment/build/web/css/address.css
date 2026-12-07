@@ -1,0 +1,275 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+:root{
+  --sp:#d62828;
+  --sp-dark:#b71c1c;
+
+  --bg:#f5eee9;
+  --border:#e6d8d1;
+
+  --text:#2b2b2b;
+  --muted:#7a7a7a;
+
+  --card:#fdf6f1;
+}
+
+body{
+  font-family:'Roboto',sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+
+/* NAV */
+nav{
+  background:linear-gradient(135deg,#d62828,#b71c1c);
+  padding:10px 0;
+}
+
+.nav-inner{
+  max-width:1200px;
+  margin:0 auto;
+  padding:0 16px;
+  display:flex;
+  align-items:center;
+  gap:20px;
+}
+
+.logo{
+  color:#fdf6f1;
+  font-size:24px;
+  font-weight:700;
+  text-decoration:none;
+}
+
+/* LAYOUT */
+.wrap{
+  max-width:1200px;
+  margin:16px auto;
+  padding:0 16px;
+  display:flex;
+  gap:14px;
+}
+
+/* SIDEBAR */
+.sidebar{
+  width:210px;
+  flex-shrink:0;
+}
+
+.menu-box{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:6px;
+  overflow:hidden;
+}
+
+.menu-section{
+  padding:12px 16px 4px;
+  font-size:12px;
+  color:var(--muted);
+  font-weight:700;
+  text-transform:uppercase;
+}
+
+.menu-link{
+  display:block;
+  padding:10px 16px;
+  color:var(--text);
+  text-decoration:none;
+  font-size:14px;
+  border-left:3px solid transparent;
+  transition:.15s;
+}
+
+.menu-link:hover{
+  background:#fff1eb;
+  color:var(--sp);
+}
+
+.menu-link.active{
+  border-left-color:var(--sp);
+  color:var(--sp);
+  background:#fdecec;
+  font-weight:600;
+}
+
+/* MAIN */
+.main{
+  flex:1;
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:6px;
+  overflow:hidden;
+}
+
+.main-head{
+  padding:16px 22px;
+  border-bottom:1px solid var(--border);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.main-head h2{
+  font-size:17px;
+  font-weight:700;
+}
+
+/* BUTTON ADD */
+.btn-add{
+  background:var(--sp);
+  color:#fff;
+  text-decoration:none;
+  padding:9px 18px;
+  border-radius:6px;
+  font-size:13px;
+  font-weight:500;
+  transition:.2s;
+}
+
+.btn-add:hover{
+  background:var(--sp-dark);
+  transform:translateY(-1px);
+}
+
+/* BODY */
+.main-body{
+  padding:0;
+}
+
+/* MESSAGE */
+.msg-ok{
+  background:#f6ffed;
+  border:1px solid #b7eb8f;
+  color:#389e0d;
+  padding:10px 14px;
+  font-size:13px;
+  border-bottom:1px solid var(--border);
+}
+
+.msg-err{
+  background:#fff1f0;
+  border:1px solid #ffa39e;
+  color:#cf1322;
+  padding:10px 14px;
+  font-size:13px;
+  border-bottom:1px solid var(--border);
+}
+
+/* EMPTY */
+.empty{
+  text-align:center;
+  padding:48px;
+  color:var(--muted);
+}
+
+/* ADDRESS ITEM */
+.addr-item{
+  display:flex;
+  align-items:flex-start;
+  gap:20px;
+  padding:18px 22px;
+  border-bottom:1px solid var(--border);
+}
+
+.addr-item:last-child{
+  border-bottom:none;
+}
+
+.addr-info{
+  flex:1;
+}
+
+.addr-name{
+  font-size:15px;
+  font-weight:600;
+  margin-bottom:4px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.addr-phone{
+  font-size:13px;
+  color:var(--muted);
+  margin-bottom:6px;
+}
+
+.addr-line{
+  font-size:14px;
+  color:#555;
+  line-height:1.5;
+}
+
+/* BADGE */
+.badge-default{
+  border:1px solid var(--sp);
+  color:var(--sp);
+  font-size:11px;
+  font-weight:600;
+  padding:2px 8px;
+  border-radius:4px;
+  background:#fff1eb;
+}
+
+/* ACTION */
+.addr-actions{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-end;
+  gap:10px;
+  min-width:180px;
+}
+
+.action-links{
+  display:flex;
+  gap:6px;
+  align-items:center;
+}
+
+.action-links a,
+.action-links button{
+  font-size:13px;
+  color:var(--sp);
+  background:none;
+  border:none;
+  cursor:pointer;
+  text-decoration:none;
+}
+
+.action-links a:hover,
+.action-links button:hover{
+  text-decoration:underline;
+}
+
+.action-links .sep{
+  color:var(--border);
+}
+
+/* BUTTON DEFAULT */
+.btn-default{
+  background:#fff;
+  border:1px solid var(--border);
+  padding:7px 14px;
+  border-radius:6px;
+  font-size:13px;
+  cursor:pointer;
+  color:var(--text);
+  transition:.15s;
+}
+
+.btn-default:hover{
+  border-color:var(--sp);
+  color:var(--sp);
+  background:#fff1eb;
+}
+
+.btn-default:disabled{
+  opacity:.4;
+  cursor:not-allowed;
+}
+

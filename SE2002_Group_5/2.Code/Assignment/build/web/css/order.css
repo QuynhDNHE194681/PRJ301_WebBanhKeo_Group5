@@ -1,0 +1,242 @@
+/* ===== PAGE BACKGROUND ===== */
+
+body{
+    margin:0;
+    font-family:Segoe UI, Arial, sans-serif;
+    background:#f4f6f9;
+}
+/* ===== LAYOUT ===== */
+
+.main-wrap{
+    margin-left:230px;
+    padding:30px;
+    min-height:100vh;
+    background:#f4f6f9;
+}
+
+.topbar{
+    margin-bottom:20px;
+}
+
+.topbar h1{
+    margin:0;
+}
+/* ===== TABLE CARD ===== */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:13px;
+    background:#fff;
+    border-radius:8px;
+    overflow:hidden;
+    box-shadow:0 2px 8px rgba(0,0,0,.06);
+}
+/* ===== CONTENT WRAP ===== */
+
+.content{
+    width:100%;
+}
+/* ===== CARD ===== */
+
+.table-card{
+    background:#fff;
+    padding:25px;
+    border-radius:8px;
+    box-shadow:0 2px 8px rgba(0,0,0,.06);
+}
+
+/* header */
+
+th{
+    background:#f8f9fa;
+    padding:11px 14px;
+    text-align:left;
+    font-weight:600;
+    color:#555;
+    border-bottom:2px solid #e0e0e0;
+}
+
+/* row */
+
+td{
+    padding:11px 14px;
+    border-bottom:1px solid #f0f0f0;
+    vertical-align:middle;
+}
+
+tr:last-child td{
+    border-bottom:none;
+}
+
+tr:hover td{
+    background:#fafafa;
+}
+
+/* ===== STATUS BADGE ===== */
+
+.badge{
+    padding:4px 11px;
+    border-radius:20px;
+    font-size:11px;
+    font-weight:600;
+    display:inline-block;
+}
+
+/* trạng thái */
+
+.badge-Pending{
+    background:#fff8e1;
+    color:#f57f17;
+}
+
+.badge-Processing{
+    background:#e3f2fd;
+    color:#1565c0;
+}
+
+.badge-Shipped{
+    background:#e8eaf6;
+    color:#283593;
+}
+
+.badge-Delivered{
+    background:#e0f2f1;
+    color:#00695c;
+}
+
+.badge-Completed{
+    background:#e8f5e9;
+    color:#2e7d32;
+}
+
+.badge-Cancelled,
+.badge-Bomb{
+    background:#ffebee;
+    color:#c62828;
+}
+
+/* ===== UPDATE FORM ===== */
+
+.status-form{
+    display:flex;
+    gap:6px;
+    align-items:center;
+}
+
+.status-form select{
+    padding:5px 9px;
+    border:1px solid #ddd;
+    border-radius:4px;
+    font-size:12px;
+    cursor:pointer;
+}
+
+/* update button */
+
+.status-form button{
+    padding:6px 12px;
+    background:#1a1a2e;
+    color:#fff;
+    border:none;
+    border-radius:4px;
+    cursor:pointer;
+    font-size:12px;
+    font-weight:600;
+}
+
+.status-form button:hover{
+    background:#e94560;
+}
+
+/* ===== ACTION BUTTON ===== */
+
+.btn{
+    padding:6px 12px;
+    border-radius:4px;
+    font-size:12px;
+    font-weight:600;
+    border:none;
+    cursor:pointer;
+}
+
+.btn-bomb{
+    background:#ffebee;
+    color:#c62828;
+    border:1px solid #ffcdd2;
+}
+
+.btn-bomb:hover{
+    background:#c62828;
+    color:#fff;
+}
+
+/* disabled */
+
+.btn-disabled{
+    opacity:.55;
+    cursor:not-allowed !important;
+    pointer-events:none;
+}
+
+/* ===== PAGINATION ===== */
+
+.pagination{
+    display:flex;
+    gap:6px;
+    margin-top:18px;
+    align-items:center;
+}
+
+.page-btn{
+    padding:6px 12px;
+    border:1px solid #ddd;
+    background:#fff;
+    border-radius:4px;
+    text-decoration:none;
+    color:#333;
+    font-size:13px;
+}
+
+.page-btn.active{
+    background:#1a1a2e;
+    color:#fff;
+    border-color:#1a1a2e;
+    font-weight:600;
+}
+
+/* ===== MESSAGE BOX ===== */
+
+.msg-box{
+    padding:12px 14px;
+    border-radius:6px;
+    margin-bottom:16px;
+    font-size:13px;
+}
+
+.msg-success{
+    background:#e8f5e9;
+    color:#2e7d32;
+    border:1px solid #c8e6c9;
+}
+
+.msg-error{
+    background:#ffebee;
+    color:#c62828;
+    border:1px solid #ffcdd2;
+}
+
+/* ===== EMPTY ===== */
+
+.empty-box{
+    text-align:center;
+    padding:34px;
+    color:#999;
+}
+
+/* center action */
+
+.action-wrap{
+    display:flex;
+    justify-content:center;
+}

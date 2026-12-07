@@ -1,0 +1,227 @@
+/* ===== GLOBAL ===== */
+
+body{
+    margin:0;
+    font-family:Segoe UI, Arial, sans-serif;
+    background:#f4f6f9;
+}
+
+/* ===== LAYOUT ===== */
+
+.main-wrap{
+    margin-left:230px;
+    padding:30px;
+    min-height:100vh;
+    background:#f4f6f9;
+}
+
+.topbar{
+    margin-bottom:20px;
+}
+
+.topbar h1{
+    margin:0;
+}
+
+/* ===== CONTENT ===== */
+
+.content{
+    width:100%;
+}
+
+/* ===== CARD ===== */
+
+.config-card{
+    background:#fff;
+    padding:30px;
+    border-radius:8px;
+    box-shadow:0 2px 8px rgba(0,0,0,.06);
+    margin-bottom:25px;
+}
+
+.config-title{
+    font-weight:600;
+    margin-bottom:15px;
+    font-size:16px;
+}
+
+/* ===== FORM ===== */
+
+.config-form{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    align-items:flex-end;
+}
+
+.form-group{
+    display:flex;
+    flex-direction:column;
+}
+
+.form-group label{
+    font-size:13px;
+    margin-bottom:5px;
+    color:#555;
+}
+
+.form-group input{
+    padding:6px 10px;
+    border:1px solid #ddd;
+    border-radius:4px;
+}
+
+/* ===== BUTTON ===== */
+
+.btn{
+    padding:6px 12px;
+    border-radius:4px;
+    text-decoration:none;
+    font-size:13px;
+    border:none;
+    cursor:pointer;
+}
+
+/* nút cập nhật nhỏ lại */
+
+.btn-save{
+    background:#1a1a2e;
+    color:#fff;
+    padding:5px 12px;
+    font-size:12px;
+    height:32px;
+}
+
+.btn-save:hover{
+    background:#e94560;
+}
+
+.btn-edit{
+    background:#3949ab;
+    color:#fff;
+    padding:5px 12px;
+    font-size:12px;
+}
+
+/* ===== TABLE ===== */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:13px;
+    background:#fff;
+    border-radius:8px;
+    overflow:hidden;
+    box-shadow:0 2px 8px rgba(0,0,0,.06);
+}
+
+th{
+    background:#f8f9fa;
+    padding:10px 14px;
+    text-align:left;
+    font-weight:600;
+    color:#555;
+    border-bottom:2px solid #e0e0e0;
+}
+
+td{
+    padding:10px 14px;
+    border-bottom:1px solid #f0f0f0;
+}
+
+tr:hover td{
+    background:#fafafa;
+}
+
+/* ===== STATUS BADGE ===== */
+
+.badge{
+    padding:3px 10px;
+    border-radius:20px;
+    font-size:11px;
+    font-weight:600;
+}
+
+.badge-Pending{
+    background:#fff8e1;
+    color:#f57f17;
+}
+
+.badge-Processing{
+    background:#e3f2fd;
+    color:#1565c0;
+}
+
+.badge-Shipped{
+    background:#e8eaf6;
+    color:#283593;
+}
+
+.badge-Delivered{
+    background:#e8f5e9;
+    color:#2e7d32;
+}
+
+.badge-Cancelled{
+    background:#ffebee;
+    color:#c62828;
+}
+
+.badge-Confirmed{
+    background:#e8f5e9;
+    color:#2e7d32;
+}
+
+.badge-Preparing{
+    background:#fff8e1;
+    color:#f57f17;
+}
+
+.badge-Shipping{
+    background:#e3f2fd;
+    color:#1565c0;
+}
+
+/* ===== PAGINATION ===== */
+
+.pagination{
+    display:flex;
+    gap:6px;
+    margin-top:18px;
+}
+
+.page-btn{
+    padding:6px 12px;
+    border:1px solid #ddd;
+    background:#fff;
+    border-radius:4px;
+    text-decoration:none;
+    color:#333;
+    font-size:14px;
+}
+
+.page-btn.active{
+    background:#1a1a2e;
+    color:#fff;
+    font-weight:700;
+    border-color:#1a1a2e;
+}
+
+/* ===== MESSAGE ===== */
+
+.msg-box{
+    padding:10px 14px;
+    border-radius:6px;
+    margin-bottom:15px;
+    font-size:14px;
+}
+
+.msg-success{
+    background:#e8f5e9;
+    color:#2e7d32;
+}
+
+.msg-error{
+    background:#ffebee;
+    color:#c62828;
+}
